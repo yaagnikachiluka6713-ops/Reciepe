@@ -1,1 +1,1 @@
-# Reciepe
+# Recipe
